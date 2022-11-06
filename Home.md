@@ -1,2 +1,2 @@
 Welcome to the Matty wiki!
-Here is the historical documentation I managed to recover!
+[Here](https://github.com/mpalitto/Matty/wiki/Historical-documentation) is the historical documentation I managed to recover!
